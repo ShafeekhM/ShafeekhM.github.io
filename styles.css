@@ -4207,8 +4207,13 @@ html[data-theme="dark"] .exp-card {
 }
 
 .exp-card small {
-  color: var(--accent);
+  color: #b23e18;
+  opacity: 1;
   margin: 0 0 10px
+}
+
+html[data-theme="dark"] .exp-card small {
+  color: #ffc295
 }
 
 .exp-tags {
@@ -9072,7 +9077,8 @@ html[data-theme="dark"] .iso-modal-foot p {
   font: 700 10px/1 Consolas, monospace;
   letter-spacing: .12em;
   text-transform: uppercase;
-  color: #96b0ae
+  color: #96b0ae;
+  opacity: 1
 }
 
 .iso-aside-chk ul {
@@ -9172,7 +9178,8 @@ html[data-theme="dark"] .iso-modal-foot p {
   font: 600 10px/1 system-ui, sans-serif;
   letter-spacing: .06em;
   text-transform: uppercase;
-  color: #667d7c
+  color: #4a6160;
+  opacity: 1
 }
 
 .iso-a-pbar {
@@ -9429,7 +9436,7 @@ html[data-theme="dark"] .iso-modal-foot p {
   background: none;
   border: 0;
   padding: 0;
-  color: #667d7c;
+  color: #4a6160;
   font: 600 12.5px/1 system-ui, sans-serif;
   cursor: pointer
 }
@@ -9448,7 +9455,7 @@ html[data-theme="dark"] .iso-modal-foot p {
 }
 
 .iso-a-dot.is-on {
-  color: #cc5026
+  color: #b23e18
 }
 
 .iso-a-dot.is-on i {
@@ -9517,7 +9524,8 @@ html[data-theme="dark"] .iso-modal-foot p {
   font: 700 10.5px/1 Consolas, monospace;
   letter-spacing: .12em;
   text-transform: uppercase;
-  color: #153638
+  color: #153638;
+  opacity: 1
 }
 
 .iso-a-docs-lbl span {
@@ -9539,10 +9547,10 @@ html[data-theme="dark"] .iso-modal-foot p {
   text-align: left;
   padding: 10px 13px;
   border-radius: 10px;
-  background: #f7f7f1;
-  border: 1px solid #1934341e;
+  background: #f1f1ea;
+  border: 1px solid #d7dcd8;
   border-top: 3px solid #c7d0ce;
-  opacity: .56;
+  opacity: 1;
   cursor: pointer;
   transition: opacity .26s, transform .26s, border-color .22s, background .22s, box-shadow .22s
 }
@@ -9574,7 +9582,7 @@ html[data-theme="dark"] .iso-modal-foot p {
 
 .iso-a-doc-r {
   font: 500 12.5px/1.25 system-ui, sans-serif;
-  color: #566f6e
+  color: #455c5b
 }
 
 @media(max-width:980px) {
@@ -11454,7 +11462,7 @@ html[data-theme="dark"] .iso-a-doc-r {
   font: 700 10px/1.2 var(--mono, Consolas, monospace);
   text-transform: uppercase;
   letter-spacing: .1em;
-  color: #71888b;
+  color: #4b6165;
   margin-bottom: 3px
 }
 
@@ -11532,7 +11540,8 @@ html[data-theme="dark"] .iso-a-doc-r {
   font: 700 10.5px/1.2 var(--mono, Consolas, monospace);
   letter-spacing: .08em;
   text-transform: uppercase;
-  color: #137360
+  color: #137360;
+  opacity: 1
 }
 
 .deliv-body h4,
