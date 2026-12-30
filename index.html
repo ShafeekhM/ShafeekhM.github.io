@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description"
+    content="Shafeekh Melangadi — Assistant BIM Manager & Digital Delivery specialist. Interactive 3D–7D Copper Truss BIM showcase, global 16-project map, ACC Audit Hub analytics, and Model Forge tools.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shafeekhm.github.io/">
+  <meta property="og:title" content="Shafeekh Melangadi — BIM & Digital Delivery">
+  <meta property="og:description"
+    content="Interactive 3D–7D BIM portfolio covering coordination, 4D construction simulation, 5D quantities, 6D sun study, 7D handover, ACC Audit Hub and Model Forge.">
+  <meta property="og:image" content="https://shafeekhm.github.io/views/og-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://shafeekhm.github.io/views/og-preview.jpg">
+  <meta name="theme-color" content="#0d282d">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 37 38' fill='none' stroke='%23cc5026' stroke-width='3.6' stroke-linejoin='round'%3E%3Cpath d='M3 33V14L18 5M18 24L34 33V14M10 29V18L26 9M26 29V18L10 10'/%3E%3C/svg%3E">
+  <title>Shafeekh Melangadi — BIM &amp; Digital Delivery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <svg viewBox="1 3 35 32" width="56" height="54" fill="none" stroke="currentColor" stroke-width="2.8"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 33V14L18 5M18 24L34 33V14M10 29V18L26 9M26 29V18L10 10" />
+      </svg>
+      <div class="loader-title">Shafeekh Melangadi</div>
+      <small>BIM &amp; Digital Delivery</small>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+  <header>
+    <button class="brand" aria-label="Shafeekh Melangadi home"><svg viewBox="1 3 35 32" width="23" height="21"
+        fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 33V14L18 5M18 24L34 33V14M10 29V18L26 9M26 29V18L10 10" />
+      </svg><span>SM</span></button>
+    <nav aria-label="Chapters"><a href="#work">Projects</a><a href="#iso19650">ISO 19650</a><a href="#story">BIM</a><a
+        href="#management">Management</a><a href="#innovation">Software</a><a href="#bio">About</a></nav>
+    <div class="head-actions">
+      <button id="quickView" title="Recruiter quick view" aria-label="Open recruiter quick view">Summary</button>
+      <button id="themeToggle" title="Switch light or dark theme" aria-label="Toggle dark theme"
+        aria-pressed="false">◐</button>
+      <a id="cv" download="Shafeekh_Melangadi_BIM_Manager_2026.pdf" href="#cv-download">CV ↓</a>
+    </div>
+    <button id="menu" aria-label="Chapters" aria-expanded="false">☰</button>
+    <div id="progress"></div>
+  </header>
+  <main>
+    <section id="atlas">
+      <div id="intro">
+        <div class="copy">
+          <div class="eyebrow"><i></i> BIM &nbsp;/&nbsp; Digital delivery</div>
+          <h1>Shafeekh<br>Melangadi<span>.</span></h1>
+          <p>Fourteen years across five countries — from airports to Saudi Vision 2030 giga-projects, delivering ISO
+            19650 governance, 4D/5D/7D BIM and custom AI-ready software.</p>
+          <div class="hero-actions"><a class="action" href="#story">Explore BIM <span>↓</span></a><button
+              id="allProjects">All 16 projects ↗</button></div>
+        </div>
+        <div id="earth">
+          <div class="orbit"></div>
+          <div id="pins"></div>
+          <div id="atlasTools"><button id="round">Globe</button><button id="flat">World map</button><button
+              id="list">List ↗</button><button id="routePlay" aria-pressed="false"
+              title="Animate 2010–2026 career arcs">Route</button><button id="spin"
+              aria-label="Pause rotation">Ⅱ</button></div>
+        </div>
+        <div class="places">
+          <div class="eyebrow">14+ years <small>05 countries</small></div>
+          <div id="countries"></div>
+        </div>
+      </div>
+    </section>
+    <section id="work" class="page">
+      <div class="eyebrow">01 &nbsp; / &nbsp; Global delivery</div>
+      <div class="line">
+        <h2>Project portfolio</h2><button id="browse">Searchable index ↗</button>
+      </div>
+      <p class="proj-intro">Every assignment from 2010 to 2026 across Saudi Arabia, USA (remote), India, Iraq and UAE.
+        Filter by country or select any project for its full brief and visuals.</p>
+      <div id="projectFilters" class="proj-filters" role="group" aria-label="Filter projects by country"></div>
+      <div id="projectGrid" class="proj-grid"></div>
+    </section>
+    <section id="design">
+      <img src="assets/copper-truss-photoreal-study.jpg" alt="Photorealistic visualization of the Copper Truss campus with rooftop louver barriers">
+      <div>
+        <div class="eyebrow">02 &nbsp; / &nbsp; Original BIM demonstration</div>
+        <h2>Copper Truss</h2>
+        <p>Follow one building from coordination to handover. Scroll through five BIM dimensions or choose a chapter to
+          explore.</p><small>Photorealistic concept visualization · Fictional campus</small>
+      </div>
+    </section>
+    <section id="iso19650" class="page iso-section iso-opt-a" aria-labelledby="isoTitle">
+      <div class="iso-a-stage">
+        <div class="iso-a-main">
+          <div class="iso-a-head">
+            <div>
+              <div class="eyebrow">03 &nbsp; / &nbsp; BIM governance &nbsp; · &nbsp; BS EN ISO 19650-2 (UK NA)</div>
+              <h2 id="isoTitle">ISO 19650-2 workflow</h2>
+            </div>
+            <div class="iso-a-counter" aria-live="polite">
+              <span id="isoStepNum">01 / 06</span>
+              <div class="iso-a-pbar"><span id="isoStepBar"></span></div>
+              <small>Scroll to advance</small>
+            </div>
+          </div>
+          <div id="isoHub" class="iso-a-card">
+            <div id="isoPipeWrap" class="iso-a-pipe" aria-label="Interactive ISO 19650-2 delivery pipeline"></div>
+            <div id="isoScrub" class="iso-a-scrub" role="group" aria-label="Workflow steps"></div>
+            <div id="isoIdRow" class="iso-a-idrow" role="group" aria-label="UK National Annex container ID"></div>
+          </div>
+          <div class="iso-a-docs-wrap">
+            <div class="iso-a-docs-lbl"><small>Governing BIM documents</small><span id="isoDocHint">Click any card to
+                preview sample template</span></div>
+            <div id="isoTplRow" class="iso-a-docs" role="group" aria-label="Sample ISO 19650-2 document templates">
+            </div>
+          </div>
+        </div>
+        <aside id="isoSide" class="iso-a-aside" aria-live="polite"></aside>
+      </div>
+    </section>
+    <div id="story">
+      <section id="campus" class="lab guided" aria-label="Copper Truss scroll experience">
+        <div class="deck">
+          <div id="viewport" aria-label="Interactive 3D campus">
+            <div class="scene-tools">
+              <select id="view" aria-label="Camera position">
+                <option>Courtyard</option>
+                <option>Skybridge</option>
+                <option>Aerial</option>
+                <option>Rooftop plant</option>
+                <option>East bearing</option>
+                <option>Construction</option>
+                <option>Deck detail</option>
+                <option>Substructure</option>
+                <option>MEP core</option>
+                <option>Ramp approach</option>
+                <option>West core section</option>
+                <option>Bridge entrance</option>
+                <option>West lobby</option>
+              </select>
+              <button id="hudToggle" title="Toggle UMG HUD overlay" aria-label="Toggle HUD overlay"
+                aria-pressed="true">HUD</button>
+              <button id="hudSideToggle" class="hud-side-btn" title="Move HUD widgets to left or right"
+                aria-label="Move HUD widgets to left or right" aria-pressed="false">
+                <svg viewBox="0 0 20 14" aria-hidden="true">
+                  <rect x="1" y="1" width="18" height="12" rx="2.4" fill="none" stroke="currentColor"
+                    stroke-width="1.35" opacity=".78" />
+                  <rect class="hud-dock-bar" x="12.5" y="3" width="4.5" height="8" rx="1.1" fill="currentColor" />
+                  <line class="hud-dock-tick" x1="4" y1="7" x2="9.5" y2="7" stroke="currentColor" stroke-width="1.2"
+                    stroke-linecap="round" opacity=".45" />
+                </svg>
+              </button>
+              <button id="reset" title="Reset camera" aria-label="Reset camera">↺</button>
+              <button id="expand" aria-label="Expand model" title="Expand model">⛶</button>
+            </div>
+            <div class="caption">Drag to orbit · Scroll or pinch to zoom</div>
+            <button id="interact" class="switch" aria-pressed="false" aria-controls="panel">Explore model ↗</button>
+            <div id="campusLoader" role="status" aria-live="polite"><i class="cl-ring" aria-hidden="true"></i><span>Loading Copper Truss 3D campus…</span></div>
+          </div>
+          <div id="dimensions" role="group" aria-label="BIM dimensions"></div>
+        </div>
+        <aside>
+          <div class="eyebrow"><i></i> Nexus &nbsp;/&nbsp; Copper Truss</div>
+          <div id="guide"></div>
+          <div id="panel" inert></div>
+          <div class="note">Original model · Illustrative data</div>
+        </aside>
+      </section>
+    </div>
+    <section id="management" class="page dark">
+      <div class="eyebrow">04 &nbsp; / &nbsp; BIM management &amp; strategy</div>
+      <h2>Leading people, models &amp; data at scale</h2>
+      <p>From 28 package contractor BIM teams and 1,647 federated models on Shura Island to automated QA checks and
+        executive analytics — scroll to step through all five leadership pillars.</p>
+      <div id="mgmtTrack">
+        <div id="mgmtSticky">
+          <div id="mgmtStepper" role="navigation" aria-label="BIM management pillars">
+            <div class="mgmt-prog"><i id="mgmtProg"></i></div>
+            <div class="mgmt-steps">
+              <button type="button" data-mstep="0" aria-current="true"><b>01</b><span>People &amp; Teams</span></button>
+              <button type="button" data-mstep="1"><b>02</b><span>Model Governance</span></button>
+              <button type="button" data-mstep="2"><b>03</b><span>Data &amp; Analytics</span></button>
+              <button type="button" data-mstep="3"><b>04</b><span>Workflow &amp; Risk</span></button>
+              <button type="button" data-mstep="4"><b>05</b><span>Strategy &amp; ROI</span></button>
+            </div>
+          </div>
+          <div id="dashboard"></div>
+        </div>
+      </div>
+    </section>
+    <section id="innovation" class="page dark">
+      <div class="eyebrow">05 &nbsp; / &nbsp; Software &amp; automation</div>
+      <h2>Software &amp; automation</h2>
+      <p>Custom C#, .NET, Python, Dynamo and local AI tools that cut manual QA hours, catch defects before handover,
+        track multi-package progress and keep project data private — scroll to step through all four modules.</p>
+      <div id="toolTrack">
+        <div id="toolSticky">
+          <div id="toolStepper" role="navigation" aria-label="Software toolkit modules">
+            <div class="mgmt-prog"><i id="toolProg"></i></div>
+            <div class="mgmt-steps tool-steps">
+              <button type="button" data-tstep="0" aria-current="true"><b>01</b><span>Model Forge</span></button>
+              <button type="button" data-tstep="1"><b>02</b><span>ACC Audit Hub</span></button>
+              <button type="button" data-tstep="2"><b>03</b><span>Dynamo &amp; Automation</span></button>
+              <button type="button" data-tstep="3"><b>04</b><span>AI &amp; Digital Twins</span></button>
+            </div>
+          </div>
+          <div id="software"></div>
+        </div>
+      </div>
+    </section>
+    <section id="deliverables" class="page deliv-section">
+      <div class="eyebrow">06 &nbsp; / &nbsp; Engineering deliverables</div>
+      <div class="deliv-head">
+        <div>
+          <h2>Structural BIM &amp; detailing</h2>
+          <p class="proj-intro">Cropped production shop drawings, 3D reinforcement cages, Bar Bending Schedules and
+            structural framing views from Al Najaf Airport T2, Baghdad Mall Bridge and Al Zafaraniya (ZRC). Click any
+            plate to inspect full size.</p>
+        </div>
+        <div id="delivFilters" class="proj-filters deliv-filters" role="group"
+          aria-label="Filter engineering deliverables"></div>
+      </div>
+      <div id="delivFeature" class="deliv-feature"></div>
+      <div id="delivGrid" class="deliv-grid"></div>
+    </section>
+    <section id="bio" class="page">
+      <div id="profile"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Shafeekh Melangadi">
+        <div>
+          <div class="eyebrow">07 &nbsp; / &nbsp; About me</div>
+          <h2>Shafeekh Melangadi</h2><strong>Assistant BIM Manager · Red Sea Global</strong>
+          <p>Grounded in site engineering, material inspection and surveying — ensuring every BIM workflow delivers
+            models
+            that construction, review and operations teams can trust.</p>
+          <p>At Shura Island, drives BIM governance and digital delivery across 28 package contractors and 1,647 models,
+            backed by custom C#, .NET and Python automation across QA/QC, analytics and handover.</p>
+        </div>
+      </div>
+      <div class="history">
+        <div>
+          <h3>Experience</h3>
+          <div id="career"></div>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <div id="education"></div>
+          <h3>Credentials</h3>
+          <div id="credentials"></div>
+          <h3>Memberships &amp; languages</h3>
+          <div id="memberships"></div>
+          <div id="languages"></div>
+        </div>
+      </div>
+      <div id="expertise"></div>
+    </section>
+  </main>
+  <footer id="contact" class="page dark">
+    <div class="eyebrow">08 &nbsp; / &nbsp; Contact</div>
+    <h2>Let’s talk about your project.</h2>
+    <div class="links"><a id="email" href="mailto:shefypattambi@gmail.com">Email me ↗</a><a href="https://www.linkedin.com/in/shafeekh-melangadi-4870a672/" rel="noopener noreferrer"
+        target="_blank">LinkedIn ↗</a><button id="download">Download CV ↓</button><a href="#atlas">Back to top ↑</a>
+    </div>
+    <details>
+      <summary>Images &amp; model credits</summary>
+      <p><a href="https://commons.wikimedia.org/wiki/File:Coral_Bloom_Concept.jpg">Shura Island Coral Bloom</a> · Salman
+        Al-Mazini (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>). Project thumbnails labeled
+        Concept illustration are AI-generated editorial artwork depicting project types (not official site photographs).
+      </p>
+      <p><a
+          href="https://commons.wikimedia.org/wiki/File:Terminal_2_Departure_of_Kempegowda_International_Airport.jpg">BLR
+          T2 Departures Exterior</a> · Sameer2905 (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA
+          4.0</a>). Scaled and cropped for display. BIAL T2 aerial render, night forest-belt render, masterplan,
+        check-in renders &amp; hall photos supplied by user.</p>
+      <p>Baghdad Mall Bridge, Al Najaf Airport T2, Al Zafaranya, KUH 600-Bed Educational Hospital &amp; Michael Cinco
+        images © <a href="https://www.amtech-me.com/">A M TECH</a> (used with permission: <a
+          href="https://www.amtech-me.com/project/baghdad-mall-bridge/">Baghdad Mall Bridge</a>, <a
+          href="https://www.amtech-me.com/project/najaf-airport-terminal-2/">Najaf Airport T2</a>, <a
+          href="https://www.amtech-me.com/project/al-zafaranya/">Al Zafaranya</a>, <a
+          href="https://www.amtech-me.com/project/kuh-600-bed-educational-hospital/">KUH Hospital</a>, <a
+          href="https://www.amtech-me.com/project/michael-cinco/">Michael Cinco</a>). Karbala International Airport T2
+        (Ziyarah Terminal) render &amp; structural steel BIM images courtesy of <a
+          href="https://www.tekla.com/ae/bim-awards/karbala-international-airport-ziyarah-terminal" target="_blank"
+          rel="noopener noreferrer">Trimble Tekla BIM Awards</a>. Baghdad Mall Rooftop Helipad
+        aerial photo and cropped structural BIM / rebar shop drawing plates supplied by user (title blocks removed for
+        display).</p>
+      <p><a href="https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky">Kloofendal 48d Partly Cloudy (Pure
+          Sky)</a> · Greg Zaal and Jarod Guest, Poly Haven. Map data from Natural Earth via world-atlas. Project pins
+        are approximate. Copper Truss is an original illustrative Three.js model based on an AI-generated concept
+        render.</p>
+      <p>Surface textures from Poly Haven · <a href="https://polyhaven.com/a/concrete_pavement">Concrete Pavement</a>
+        and <a href="https://polyhaven.com/a/white_marble">White Marble</a> · CC0.</p>
+    </details>
+    <div class="footer-copy">
+      <span>© <span id="copyYear">2026</span> Shafeekh Melangadi. All rights reserved.</span>
+      <small>Original portfolio content, code &amp; Copper Truss 3D model · Third-party imagery remains the property of its respective owners as credited above.</small>
+    </div>
+  </footer>
+  <dialog aria-label="Project details"><button id="close" aria-label="Close">×</button>
+    <article></article>
+  </dialog>
+  <dialog id="quickDialog" aria-label="Recruiter quick view"><button id="quickClose" class="close"
+      aria-label="Close quick view">×</button>
+    <div id="quickBody"></div>
+  </dialog>
+  <dialog id="imgLightbox" aria-label="Screenshot preview"><button id="lbClose" class="close"
+      aria-label="Close preview">×</button>
+    <div id="lbFrame"></div>
+    <p id="lbCap"></p>
+  </dialog>
+  <dialog id="omDialog" aria-label="O&M manual viewer"><button id="omClose" class="close"
+      aria-label="Close O&amp;M manual">×</button>
+    <div id="omBody"></div>
+  </dialog>
+  <dialog id="bearingDetail" aria-labelledby="bearingTitle">
+    <div class="bd-head">
+      <div><small>STR-01　 /　 STRUCTURE　 ·　 L03</small>
+        <h2 id="bearingTitle">East bridge bearing</h2>
+      </div>
+      <button id="bdClose" autofocus aria-label="Close bearing inspection">×</button>
+    </div>
+    <div class="bd-layout">
+      <div class="bd-left">
+        <div id="bdStage" aria-label="Isolated bearing. Drag to orbit, pinch or scroll to zoom.">
+          <small>BRG-E01　 /　 <span id="bdPose"></span></small>
+          <svg id="bdGuide" aria-hidden="true">
+            <line stroke="#ffcb8e" stroke-width="1.5" />
+            <circle r="3" fill="#ffcb8e" />
+          </svg>
+          <div id="bdTag"></div>
+          <div id="bdDots"></div>
+          <button id="bdHome">Reset view</button>
+        </div>
+        <div class="bd-tools">
+          <label for="bdExplode">Explode <output id="bdAmount"></output></label>
+          <input type="range" min="0" max="100" value="0" id="bdExplode">
+          <button id="bdReset">Assemble</button><button id="bdMeasure" aria-expanded="false"
+            aria-controls="bdMeter">Measure</button>
+        </div>
+        <div id="bdMeter" hidden>
+          <div><select id="bdFrom" aria-label="Measure from"></select><span>→</span><select id="bdTo"
+              aria-label="Measure to"></select>
+            <button id="bdClear">Clear</button>
+          </div>
+          <output id="bdResult" aria-live="polite"></output>
+        </div>
+      </div>
+      <div class="bd-info">
+        <small>ASSEMBLED SECTION　 /　 MM</small>
+        <div id="bdSection"></div>
+        <label for="bdPart">Selected component</label><select id="bdPart"></select>
+        <div id="bdProperties" aria-live="polite"></div>
+        <p>Illustrative detail · Projected anchors and joint · Truss and cover cropped</p>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="structDetail" aria-labelledby="sdTitle">
+    <div class="bd-head">
+      <div><small id="sdCode"></small>
+        <h2 id="sdTitle">Structural detail</h2>
+      </div>
+      <button id="sdClose" autofocus aria-label="Close structural detail">×</button>
+    </div>
+    <div class="bd-layout">
+      <div class="bd-left">
+        <div id="sdStage" aria-label="Isolated structural assembly. Drag to orbit, scroll to zoom.">
+          <small><span id="sdBadge"></span><span id="sdPose"></span></small>
+          <button id="sdHostToggle" hidden aria-pressed="false">Hide host</button>
+          <button id="sdHome">Reset view</button>
+        </div>
+        <div class="bd-tools">
+          <label for="sdExplode">Explode <output id="sdAmount"></output></label>
+          <input type="range" min="0" max="100" value="0" id="sdExplode">
+          <button id="sdReset">Assemble</button><button id="sdMeasure" aria-expanded="false"
+            aria-controls="sdMeter">Measure</button>
+        </div>
+        <div id="sdMeter" hidden>
+          <div><select id="sdFrom" aria-label="Measure from"></select><span>→</span><select id="sdTo"
+              aria-label="Measure to"></select>
+            <button id="sdClear">Clear</button>
+          </div>
+          <output id="sdResult" aria-live="polite"></output>
+        </div>
+      </div>
+      <div class="bd-info">
+        <small>LINKED SECTION　 /　 MM</small>
+        <div id="sdSection"></div>
+        <label for="sdPart">Selected part / bar mark</label><select id="sdPart"></select>
+        <div id="sdProperties" aria-live="polite"></div>
+        <div id="sdSchedule" hidden></div>
+        <p id="sdNote"></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="isoDocDialog" aria-labelledby="isoDocTitle">
+    <div class="bd-head">
+      <div><small id="isoDocCode"></small>
+        <h2 id="isoDocTitle">Sample template</h2>
+      </div>
+      <button id="isoDocClose" autofocus aria-label="Close template preview"><svg viewBox="0 0 16 16" width="14"
+          height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+          <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" />
+        </svg></button>
+    </div>
+    <div id="isoDocBody" class="iso-modal-body"></div>
+  </dialog>
+  <script src="app.js" defer></script>
+</body>
+
+</html>
