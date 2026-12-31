@@ -7159,7 +7159,7 @@ ISO 19650 compliance: ${ue}% | Unresolved clashes: ${N("clOpen").toLocaleString(
           <small>Procedure checklist</small>
           <ul>${$.checks.map(z=>`<li>${Wi(z)}</li>`).join("")}</ul>
         </div>
-        <button type="button" class="iso-aside-diag" data-open-doc="${$.primaryDoc}" aria-label="${Wi($.primaryLabel)} \xB7 LIVE DIAGRAM Expand \u2197 \u2014 open diagram and table">
+        <button type="button" class="iso-aside-diag" data-open-doc="${$.primaryDoc}" title="Open ${Wi($.primaryLabel)} diagram and table">
           <span class="iso-aside-diag-top"><span>${Wi($.primaryLabel)} \xB7 LIVE DIAGRAM</span><em>Expand \u2197</em></span>
           <span class="iso-aside-diag-svg" aria-hidden="true">${im($.primaryDoc,"isoS")}</span>
         </button>
