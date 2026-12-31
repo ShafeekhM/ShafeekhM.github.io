@@ -9298,7 +9298,8 @@ html[data-theme="dark"] .iso-modal-foot p {
   filter: drop-shadow(0 10px 22px rgba(21, 54, 56, .22))
 }
 
-.iso-a-node.is-shared.is-on .iso-a-bg {
+.iso-a-node.is-shared.is-on .iso-a-bg,
+.iso-a-node.is-rework.is-on .iso-a-bg {
   stroke: #cc5026;
   stroke-width: 2.2
 }
@@ -9733,6 +9734,35 @@ html[data-theme="dark"] .iso-modal-foot p {
   .iso-aside-in p {
     font-size: 13px;
     line-height: 1.4
+  }
+
+  .iso-aside-in {
+    gap: 8px;
+    padding: 0
+  }
+
+  .iso-aside-chk {
+    gap: 4px;
+    padding-top: 0
+  }
+
+  .iso-aside-chk li {
+    font-size: 12px;
+    line-height: 1.3
+  }
+
+  .iso-aside-foot {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 6px;
+    padding-top: 4px
+  }
+
+  .iso-aside-btn,
+  .iso-aside-next {
+    padding: 8px 10px;
+    font-size: 11px;
+    white-space: nowrap
   }
 
   .iso-aside-diag-svg svg {
