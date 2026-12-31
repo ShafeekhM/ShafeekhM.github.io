@@ -38,7 +38,7 @@
       </svg>
       <div class="loader-title">Shafeekh Melangadi</div>
       <small>BIM &amp; Digital Delivery</small>
-      <div class="loader-bar"><span></span></div>
+      <div class="loader-bar"><span id="loaderBarFill"></span></div>
     </div>
   </div>
   <header>
@@ -167,7 +167,15 @@
             </div>
             <div class="caption">Drag to orbit · Scroll or pinch to zoom</div>
             <button id="interact" class="switch" aria-pressed="false" aria-controls="panel">Explore model ↗</button>
-            <div id="campusLoader" role="status" aria-live="polite"><i class="cl-ring" aria-hidden="true"></i><span>Loading Copper Truss 3D campus…</span></div>
+            <div id="campusLoader" role="status" aria-live="polite">
+              <div class="cl-scrim" aria-hidden="true"></div>
+              <div class="cl-card">
+                <span class="cl-eye">3D–7D BIM WALKTHROUGH</span>
+                <strong class="cl-title">Copper Truss Campus</strong>
+                <div class="cl-bar" aria-hidden="true"><span id="clBarFill"></span></div>
+                <span class="cl-msg" id="clMsg">Preparing 3D engine…</span>
+              </div>
+            </div>
           </div>
           <div id="dimensions" role="group" aria-label="BIM dimensions"></div>
         </div>
