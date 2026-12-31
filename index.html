@@ -27,7 +27,7 @@
 </head>
 
 <body>
-  <div id="loader" aria-hidden="true">
+  <div id="loader" class="done" aria-hidden="true">
     <div class="loader-inner">
       <svg viewBox="1 3 35 32" width="56" height="54" fill="none" stroke="currentColor" stroke-width="2.8"
         stroke-linecap="round" stroke-linejoin="round">
@@ -90,7 +90,7 @@
       <div id="projectGrid" class="proj-grid"></div>
     </section>
     <section id="design">
-      <img src="assets/copper-truss-photoreal-study.webp" alt="Photorealistic visualization of the Copper Truss campus with rooftop louver barriers">
+      <img src="assets/copper-truss-photoreal-study.webp" srcset="assets/copper-truss-photoreal-study-800.webp 800w, assets/copper-truss-photoreal-study.webp 1100w" sizes="(max-width: 800px) 100vw, 1100px" alt="Photorealistic visualization of the Copper Truss campus with rooftop louver barriers" width="1100" height="825" loading="lazy" decoding="async">
       <div>
         <div class="eyebrow">02 &nbsp; / &nbsp; Original BIM demonstration</div>
         <h2>Copper Truss</h2>
@@ -113,7 +113,7 @@
             </div>
           </div>
           <div id="isoHub" class="iso-a-card">
-            <div id="isoPipeWrap" class="iso-a-pipe" aria-label="Interactive ISO 19650-2 delivery pipeline"></div>
+            <div id="isoPipeWrap" class="iso-a-pipe" role="region" aria-label="Interactive ISO 19650-2 delivery pipeline"></div>
             <div id="isoScrub" class="iso-a-scrub" role="group" aria-label="Workflow steps"></div>
             <div id="isoIdRow" class="iso-a-idrow" role="group" aria-label="UK National Annex container ID"></div>
           </div>
@@ -233,7 +233,7 @@
       <div id="delivGrid" class="deliv-grid"></div>
     </section>
     <section id="bio" class="page">
-      <div id="profile"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Shafeekh Melangadi">
+      <div id="profile"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Shafeekh Melangadi" width="520" height="693" loading="lazy" decoding="async">
         <div>
           <div class="eyebrow">07 &nbsp; / &nbsp; About me</div>
           <h2>Shafeekh Melangadi</h2><strong>Assistant BIM Manager · Red Sea Global</strong>
@@ -411,7 +411,7 @@
     </div>
     <div id="isoDocBody" class="iso-modal-body"></div>
   </dialog>
-  <script src="app.js" defer></script>
+  <script type="module" src="app.js"></script>
 </body>
 
 </html>
